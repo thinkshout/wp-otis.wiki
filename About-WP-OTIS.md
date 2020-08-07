@@ -1,0 +1,2 @@
+WP-OTIS is an open-source Wordpress plugin developed by [ThinkShout](https://thinkshout.com/) that provides a simple way to integrate a WP site with OTIS. The plugin takes care of the API integration and will update from OTIS every hour to re-import any data that has changed, and add any new data that matches the site filters.  OTIS data is saved by WP-OTIS as a custom Wordpress post type, and from there it is fully customizable just like any other Wordpress content.
+https://github.com/thinkshout/wp-otis
