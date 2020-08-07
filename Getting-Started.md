@@ -2,7 +2,7 @@
 * [WordPress](https://wordpress.org/) (4.8+)
 * [Advanced Custom Fields](https://www.advancedcustomfields.com/) plugin
 * [WP-CLI](https://wp-cli.org/)
-* An[OTIS](https://otis.traveloregon.com/) account
+* An [OTIS](https://otis.traveloregon.com/) account
 
 ## Installation steps
 
