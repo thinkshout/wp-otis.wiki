@@ -15,7 +15,7 @@ composer require thinkshout/wp-otis "^1.0"
 ### 2. Configure data filters
 WP-OTIS is configured via WordPress hooks that can be placed in a custom plugin or a theme. At minimum, you'll need to configure OTIS credentials.
 
-#### Example usage of `wp_otis_rest_auth` hook
+#### Example usage of wp_otis_rest_auth
 /*
 * Set REST Auth params for OTIS API.
  */
