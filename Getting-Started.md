@@ -1,12 +1,12 @@
 ## Requirements
-* WordPress (4.8+)
-* Advanced Custom Fields plugin
-* WP-CLI
-* An OTIS account
+* [WordPress](https://wordpress.org/) (4.8+)
+* [Advanced Custom Fields](https://www.advancedcustomfields.com/) plugin
+* [WP-CLI](https://wp-cli.org/)
+* An[OTIS](https://otis.traveloregon.com/) account
 
 ## Installation steps
 
-### 1. Download or install the plugin
+### 1. Install the plugin
 The plugin can be installed manually by downloading an archive from Github to be extracted and placed in WP's `plugins` directory, or via Composer with a command similar to this:
 `composer require thinkshout/wp-otis "^1.0"`
 
