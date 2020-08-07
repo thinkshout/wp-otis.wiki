@@ -26,5 +26,7 @@ add_filter( 'wp_otis_rest_auth', function ( $params ) {
 ```
 
 ### 3. Activate WP-OTIS and run an initial import
-
-`wp otis import` will trigger the initial import of POIs.
+To trigger the initial import of POIs, run this command:
+```
+wp otis import
+```
