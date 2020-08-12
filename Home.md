@@ -1,4 +1,4 @@
-Welcome to the wp-otis wiki!
+Welcome to the WP-OTIS wiki!
 
 1. [About WP-OTIS](https://github.com/thinkshout/wp-otis/wiki/1.-About-WP-OTIS) is an overview of what WP-OTIS is and what it provides.
 2. [Getting Started](https://github.com/thinkshout/wp-otis/wiki/2.-Getting-Started) includes dependency requirements, installation instructions, and instructions for running your first import of OTIS data.
