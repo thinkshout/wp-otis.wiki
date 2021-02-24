@@ -1,0 +1,16 @@
+The WP-OTIS plugin maps data attributes from OTIS into WP custom taxonomy terms. Most of these are name-based, tag-style taxonomies whose terms have no "memory" of their source within OTIS. The _Types_ taxonomy is different, however.
+
+## OTIS Type
+OTIS Type is a large taxonomy and is treated differently than others within WP-OTIS. It has a hierarchical structure--the Bicycling type is a child of the Outdoor Recreation type--and each term references its origin path within OTIS. Within Wordpress, going to `/wp/wp-admin/edit-tags.php?taxonomy=type` will show you a table of all Types, and under the "OTIS Path" heading, you can see a link to the OTIS API web interface where it originated. This linkage means that if a content editor wanted to change the name of "Bicycling" to "Biking" within Wordpress, that change would persist, and updates to listings that are given the type of Bicycling within OTIS would be reflected as changes to Biking in Wordpress. Even the parent-child relationship of terms in Wordpress can be edited without causing disruption to imports.
+
+In addition to the Listing Type attribute within OTIS, the OTIS Type Wordpress taxonomy also collects options from Activities, Cycling Ride Type, Event Type, and Additional Lodging Type.
+
+## Other OTIS Taxonomies
+OTIS data sets for Amenities, Tags, OTIS Categories, Retail Categories, EV Types, AVA, Prices, Ride Difficulties, Seasons, Bike-Friendly Business Amenities, Visitor Center Amenities, and Wilderness Types--and potentially other such checkbox-type data to come--are each maintained within WP-OTIS as a taxonomy by the same name. Each one is considered more tag-like than category-like, so there is no hierarchy for the data. In addition, some similar OTIS attributes are mapped into the same taxonomy together by WP-OTIS--for instance, Resort Amenities and RV Park Amenities are all grouped into Amenities.
+
+Unlike OTIS Categories, this data is entirely based on the name of the taxonomy term when it is imported. This means that new options added to the relevant attribute in OTIS is automatically imported and applied within WP-OTIS. For instance, if an OTIS editor adds a new Retail Category called "foo" and adds it to a couple of listings, then the next time those listing are imported, "foo" will appear within Wordpress in the checkbox list. If a Wordpress editor changes the name of the term "foo" to "bar," that term will persist within the Wordpress system... but the next time an import runs, all the listings that had "foo" before will get it applied again, as well.
+
+By the same token, this means that taxonomy terms added within Wordpress do not get erased by the sync process. If a DMO wanted to add a term to Amenities to indicate that it was near a stop for the local transit system, and manage that entirely within Wordpress, they would see that option within the WP-OTIS Amenities field no matter what kind of OTIS data was imported.
+
+## New OTIS Taxonomies
+An entirely new attribute, rather than a new option in an existing attribute, that is added to OTIS will not be automatically imported. It takes a small amount of developer time to add the new field and a new taxonomy if necessary, but also means pushing out a new release of the plugin to take advantage of it.
