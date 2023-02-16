@@ -6,3 +6,4 @@ Welcome to the WP-OTIS wiki!
 4. [WP-OTIS CLI commands](https://github.com/thinkshout/wp-otis/wiki/4.-WP-CLI-Commands) provides a glossary of the WP-OTIS command-line interface.
 5. [OTIS Fields and WP Taxonomies](https://github.com/thinkshout/wp-otis/wiki/5.-OTIS-Fields-and-WP-Taxonomies) explains the organizational structures available for OTIS data that is imported into Wordpress.
 6. [The WP-OTIS Dashboard](https://github.com/thinkshout/wp-otis/wiki/6.-The-WP-OTIS-Dashboard) breaks down the tools and logging available from within the Wordpress admin interface from v1.1.0 onward.
+7. [WP-OTIS Hooks Available](https://github.com/thinkshout/wp-otis/wiki/7.-WordPress-Hooks-Available) lists all WordPress hooks available from WP-OTIS
